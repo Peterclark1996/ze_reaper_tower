@@ -1,0 +1,26 @@
+{
+    "dependencies": {
+        "cs_script-extended": "link:cs_script-extended",
+        "@s2ze/math": "^2.20.2",
+        "@s2ze/debug": "^2.20.3",
+        "@s2ze/scheduler": "^2.23.5",
+        "@s2ze/types": "^2.20.3"
+    },
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "bun run typegen && bun run --parallel typegen:watch rollup:watch",
+        "build": "cs_script-extended build",
+        "typegen": "cs_script-extended typegen",
+        "typegen:watch": "cs_script-extended typegen --watch",
+        "rollup:watch": "rollup -c --watch"
+    },
+    "devDependencies": {
+        "@rollup/plugin-commonjs": "^28.0.9",
+        "@rollup/plugin-node-resolve": "^16.0.3",
+        "@rollup/plugin-typescript": "^12.3.0",
+        "rollup": "^4.59.0",
+        "tslib": "^2.8.1",
+        "typescript": "^5.9.3"
+    }
+}

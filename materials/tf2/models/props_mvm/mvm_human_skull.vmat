@@ -1,0 +1,27 @@
+"Layer0"
+{
+	"Shader"		"csgo_vertexlitgeneric.vfx"
+	"TextureColor"		"materials/tf2/models/props_mvm/mvm_human_skull_color.tga"
+	"TextureNormal"		"materials/default/default_normal.tga"
+	"TextureAmbientOcclusion"		"materials/default/default_ao.tga"
+	"TextureMetalness"		"[0.000000 0.000000 0.000000]"
+	"TextureRoughness"		"materials/tf2/models/props_mvm/mvm_human_skull_rough.tga"
+	"F_SPECULAR_DIRECT"		"1"
+	"F_SPECULAR_INDIRECT"		"1"
+	"legacy_import"
+	{
+		"VertexlitGeneric"
+		{
+			"$baseTexture"		"models\props_mvm/mvm_human_skull"
+			"$basemapalphaphongmask"		"1"
+			"$phong"		"1"
+			"$phongexponent"		"5"
+			"$phongboost"		"1"
+			"$phongfresnelranges"		"[.2 1 4]"
+			"$lightwarptexture"		"models/player/pyro/pyro_lightwarp"
+			"$rimlight"		"0"
+			"$rimlightexponent"		"4"
+			"$rimlightboost"		"1"
+		}
+	}
+}

@@ -1,0 +1,186 @@
+<!-- dmx encoding keyvalues2 1 format model 22 -->
+"DmElement"
+{
+	"id" "elementid" "22cd34b6-fce7-4f23-8cbb-18d48c15c92c"
+	"name" "string" "root"
+	"skeleton" "DmeModel"
+	{
+		"id" "elementid" "dd4488a5-bec0-4702-a31f-da214331d4e6"
+		"name" "string" "skull"
+		"transform" "DmeTransform"
+		{
+			"id" "elementid" "b591ba07-f84c-4608-93c1-f174f435653f"
+			"name" "string" ""
+			"position" "vector3" "0 0 0"
+			"orientation" "quaternion" "0 0 0 1"
+		}
+		"shape" "element" ""
+		"visible" "bool" "1"
+		"children" "element_array"
+		[
+			"DmeJoint"
+			{
+				"id" "elementid" "51929d41-33d4-4886-9be4-7fad4e855b97"
+				"name" "string" "skull"
+				"transform" "DmeTransform"
+				{
+					"id" "elementid" "cce2d8d0-884f-40b4-a4a5-dbd1cebb8473"
+					"name" "string" "skull"
+					"position" "vector3" "0 0 0"
+					"orientation" "quaternion" "0 0 0 1"
+				}
+				"shape" "element" ""
+				"visible" "bool" "1"
+				"children" "element_array"
+				[
+				]
+			}
+		]
+		"jointList" "element_array"
+		[
+			"element" "51929d41-33d4-4886-9be4-7fad4e855b97"
+		]
+		"baseStates" "element_array"
+		[
+			"DmeTransformList"
+			{
+				"id" "elementid" "ad2138dc-f142-4a0f-9293-24aceedf33eb"
+				"name" "string" "bind"
+				"transforms" "element_array"
+				[
+					"DmeTransform"
+					{
+						"id" "elementid" "9e0d6d63-b9ac-4292-af69-b012d16f0de3"
+						"name" "string" "skull"
+						"position" "vector3" "0 0 0"
+						"orientation" "quaternion" "0 0 0 1"
+					}
+				]
+			}
+		]
+		"axisSystem" "DmeAxisSystem"
+		{
+			"id" "elementid" "f67e1303-3a3d-4063-b33b-a89583b94fce"
+			"name" "string" "axisSystem"
+			"upAxis" "int" "3"
+			"forwardParity" "int" "1"
+			"coordSys" "int" "0"
+		}
+	}
+	"model" "element" "dd4488a5-bec0-4702-a31f-da214331d4e6"
+	"animationList" "DmeAnimationList"
+	{
+		"id" "elementid" "53017ef3-8b79-4dbf-bd77-70e22381db48"
+		"name" "string" "animationList"
+		"animations" "element_array"
+		[
+			"DmeChannelsClip"
+			{
+				"id" "elementid" "d70426da-b351-4b76-a27c-5e38020a9738"
+				"name" "string" "idle"
+				"timeFrame" "DmeTimeFrame"
+				{
+					"id" "elementid" "b8191448-f7c3-4d0a-a8fe-cadcd3fbfdfa"
+					"name" "string" "timeFrame"
+					"start" "time" "0"
+					"duration" "time" "1.000000"
+					"offset" "time" "0"
+					"scale" "float" "1"
+				}
+				"color" "color" "0 0 0 0"
+				"text" "string" ""
+				"mute" "bool" "0"
+				"trackGroups" "element_array"
+				[
+				]
+				"displayScale" "float" "1"
+				"channels" "element_array"
+				[
+					"DmeChannel"
+					{
+						"id" "elementid" "69b12a18-d01a-4e43-9aab-69bb593eb3fd"
+						"name" "string" "skull_position"
+						"fromElement" "element" ""
+						"fromAttribute" "string" ""
+						"fromIndex" "int" "0"
+						"toElement" "element" "cce2d8d0-884f-40b4-a4a5-dbd1cebb8473"
+						"toAttribute" "string" "position"
+						"toIndex" "int" "0"
+						"mode" "int" "1"
+						"log" "DmeVector3Log"
+						{
+							"id" "elementid" "c3d6a4b8-71e2-4307-b5e3-a5d9cd9bb2a7"
+							"name" "string" "log"
+							"layers" "element_array"
+							[
+								"DmeVector3LogLayer"
+								{
+									"id" "elementid" "03f8f6b8-05b2-40cc-a205-a35ec04c0ed6"
+									"name" "string" "layer"
+									"times" "time_array"
+									[
+										"0.000000",
+										"1.000000"
+									]
+									"curvetypes" "int_array"
+									[
+									]
+									"values" "vector3_array"
+									[
+										"0.000000 0.000000 0.000000",
+										"0.000000 0.000000 0.000000"
+									]
+								}
+							]
+							"curveinfo" "element" ""
+							"usedefaultvalue" "bool" "0"
+							"defaultvalue" "vector3" "0 0 0"
+						}
+					},
+					"DmeChannel"
+					{
+						"id" "elementid" "6f0554f8-c35a-4bd8-b42a-b85c86a6e8ab"
+						"name" "string" "skull_orientation"
+						"fromElement" "element" ""
+						"fromAttribute" "string" ""
+						"fromIndex" "int" "0"
+						"toElement" "element" "cce2d8d0-884f-40b4-a4a5-dbd1cebb8473"
+						"toAttribute" "string" "orientation"
+						"toIndex" "int" "0"
+						"mode" "int" "1"
+						"log" "DmeQuaternionLog"
+						{
+							"id" "elementid" "6593dc13-71cf-49ed-b925-b7ab27d2a49e"
+							"name" "string" "log"
+							"layers" "element_array"
+							[
+								"DmeQuaternionLogLayer"
+								{
+									"id" "elementid" "cb3c8748-6e43-4765-bb60-3e72bb39f55e"
+									"name" "string" "layer"
+									"times" "time_array"
+									[
+										"0.000000",
+										"1.000000"
+									]
+									"curvetypes" "int_array"
+									[
+									]
+									"values" "quaternion_array"
+									[
+										"0.000000 0.000000 0.000000 1.000000",
+										"0.000000 0.000000 0.000000 1.000000"
+									]
+								}
+							]
+							"curveinfo" "element" ""
+							"usedefaultvalue" "bool" "0"
+							"defaultvalue" "quaternion" "0 0 0 1"
+						}
+					}
+				]
+				"frameRate" "int" "30"
+			}
+		]
+	}
+}

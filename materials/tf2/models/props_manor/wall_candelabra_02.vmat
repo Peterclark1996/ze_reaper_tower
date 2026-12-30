@@ -1,0 +1,27 @@
+"Layer0"
+{
+	"Shader"		"csgo_vertexlitgeneric.vfx"
+	"TextureColor"		"materials/tf2/models/props_manor/wall_candelabra_02_color.tga"
+	"TextureNormal"		"materials/default/default_normal.tga"
+	"TextureAmbientOcclusion"		"materials/default/default_ao.tga"
+	"TextureMetalness"		"[0.000000 0.000000 0.000000]"
+	"g_flCubeMapScalar"		"0.100000"
+	"TextureRoughness"		"materials/tf2/models/props_manor/wall_candelabra_02_rough.tga"
+	"F_SPECULAR_DIRECT"		"1"
+	"F_SPECULAR_INDIRECT"		"1"
+	"legacy_import"
+	{
+		"VertexlitGeneric"
+		{
+			"$model"		"1"
+			"$baseTexture"		"models\props_manor/wall_candelabra_02"
+			"$basemapalphaphongmask"		"1"
+			"$phong"		"1"
+			"$phongexponent"		"50"
+			"$phongboost"		"0.500000"
+			"$phongfresnelranges"		"[.1 10 10]"
+			"$envmaptint"		"[.1 .1 .1]"
+			"$envmap"		"env_cubemap"
+		}
+	}
+}

@@ -1,0 +1,120 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:vpcf66:version{dd571be4-586e-4f41-8b2d-5bbc969e1c53} -->
+{
+	_class = "CParticleSystemDefinition"
+	m_nBehaviorVersion = 12
+	m_nMaxParticles = 38
+	m_bShouldSort = false
+	m_Emitters = 
+	[
+		{
+			_class = "C_OP_ContinuousEmitter"
+			m_flEmitRate = 50.000
+		},
+	]
+	m_Initializers = 
+	[
+		{
+			_class = "C_INIT_InitFloat"
+			m_InputValue = 
+			{
+				m_nType = "PF_TYPE_RANDOM_UNIFORM"
+				m_flRandomMin = 0.550
+				m_flRandomMax = 0.550
+				m_nRandomMode = "PF_RANDOM_MODE_CONSTANT"
+			}
+			m_nOutputField = 1
+		},
+		{
+			_class = "C_INIT_RingWave"
+			m_flParticlesPerOrbit = 60.000
+			m_bEvenDistribution = true
+			m_flInitialRadius = 180.000
+			m_flThickness = 0.000
+		},
+		{
+			_class = "C_INIT_PositionOffset"
+			m_OffsetMin = [ 0.0, 0.0, 28.000 ]
+			m_OffsetMax = [ 0.0, 0.0, 28.000 ]
+		},
+		{
+			_class = "C_INIT_InitFloat"
+			m_InputValue = 
+			{
+				m_nType = "PF_TYPE_RANDOM_UNIFORM"
+				m_flRandomMin = 12.000
+				m_flRandomMax = 12.000
+				m_nRandomMode = "PF_RANDOM_MODE_CONSTANT"
+			}
+			m_nOutputField = 3
+		},
+		{
+			_class = "C_INIT_RandomColor"
+			m_ColorMin = [ 70, 255, 140 ]
+			m_ColorMax = [ 20, 190, 85 ]
+		},
+		{
+			_class = "C_INIT_InitFloat"
+			m_InputValue = 
+			{
+				m_nType = "PF_TYPE_RANDOM_UNIFORM"
+				m_flRandomMin = 0.450
+				m_flRandomMax = 0.650
+				m_nRandomMode = "PF_RANDOM_MODE_CONSTANT"
+			}
+			m_nOutputField = 7
+		},
+	]
+	m_Operators = 
+	[
+		{
+			_class = "C_OP_BasicMovement"
+			m_Gravity = [ 0.0, 0.0, 760.000 ]
+			m_fDrag = 0.100
+		},
+		{
+			_class = "C_OP_VectorNoise"
+			m_nFieldOutput = 0
+			m_vecOutputMin = [ -60.000, -60.000, -20.000 ]
+			m_vecOutputMax = [ 60.000, 60.000, 20.000 ]
+			m_fl4NoiseScale = 0.250
+			m_bAdditive = true
+			m_flNoiseAnimationTimeScale = 0.500
+		},
+		{
+			_class = "C_OP_InterpolateRadius"
+			m_flStartScale = 1.000
+			m_flEndScale = 0.150
+		},
+		{
+			_class = "C_OP_FadeInSimple"
+			m_flFadeInTime = 0.050
+		},
+		{
+			_class = "C_OP_FadeOutSimple"
+			m_flFadeOutTime = 0.600
+		},
+		{
+			_class = "C_OP_Decay"
+		},
+	]
+	m_Renderers = 
+	[
+		{
+			_class = "C_OP_RenderRopes"
+			m_bOnlyRenderInEffecsGameOverlay = true
+			m_nMinTesselation = 2
+			m_nMaxTesselation = 4
+			m_flTextureVWorldSize = 440.000
+			m_flTextureVScrollRate = -240.000
+			m_flSelfIllumAmount = 1.0
+			m_flAddSelfAmount = 0.5
+			m_vecTexturesInput = 
+			[
+				{
+					m_hTexture = resource:"materials/particle/beam_smoke_01.vtex"
+				},
+			]
+			m_nOutputBlendMode = "PARTICLE_OUTPUT_BLEND_MODE_ADD"
+		},
+	]
+}

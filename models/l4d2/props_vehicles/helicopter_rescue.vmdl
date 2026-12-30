@@ -1,0 +1,2539 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc41:version{12fc9d44-453a-4ae4-b4d9-7e2ac0bbd4e0} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "BoneMarkupList"
+				bone_cull_type = "None"
+				primary_root_bone = ""
+			},
+			{
+				_class = "WeightListList"
+				children = 
+				[
+					{
+						_class = "WeightList"
+						name = "bonemask_default"
+						default_weight = 0.0
+						weights = 
+						[
+							{
+								bone = "main_root"
+								weight = 1.0
+							},
+						]
+						master_morph_weight = -1.0
+						morph_weights = [  ]
+					},
+				]
+			},
+			{
+				_class = "Skeleton"
+				children = 
+				[
+					{
+						_class = "Bone"
+						name = "main_root"
+						children = 
+						[
+							{
+								_class = "Bone"
+								name = "piston_top"
+								origin = [ 49.38838, -96.84108, -202.00528 ]
+								angles = [ 32.76189, -93.41845, -1.8514465 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "piston_bot"
+								origin = [ 45.628765, -159.78023, -242.57974 ]
+								angles = [ -32.761887, 86.58153, -178.14854 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "back_rotor"
+								origin = [ 71.27483, 37.77823, -573.88574 ]
+								angles = [ 0.00000000000040711103, -19.504221, 0.000015418307 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "top_rotor"
+								children = 
+								[
+									{
+										_class = "Bone"
+										name = "rotor_base"
+										children = 
+										[
+											{
+												_class = "Bone"
+												name = "rotor_a"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "rotor_1"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "center_1"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "joint4"
+																		origin = [ 200.00002, 0.000015258789, 0.0000038146973 ]
+																		angles = [ 0.2195224, 0.000000029606802, -0.00000021338747 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 199.99998, -0.000045776367, 0.000002861023 ]
+																angles = [ -0.6706621, 0.000000028143578, 0.00000032001137 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -0.0000038146973, 0.0, 0.0000009536743 ]
+														angles = [ -0.00000058696935, 0.000000026680423, 0.0000002134434 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "right_side_1"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "rgt_joint2"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "rgt_joint3"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "rgt_joint4"
+																				origin = [ 200.00009, 0.000015258789, 0.000005722046 ]
+																				angles = [ 0.21952216, 0.000000026255746, 0.00000021349449 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 200.00005, -0.000015258789, 0.000005722046 ]
+																		angles = [ -0.6706624, 0.000000027309758, 0.00000032001626 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 22.605087, -0.000015258789, 4.0 ]
+																angles = [ -2.559173, 0.000000030997633, 0.00000010608256 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -22.756685, 0.0, -0.17918491 ]
+														angles = [ 2.5591724, 0.000000023850488, 0.00000032085762 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "left_side_1"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "lft_joint2"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "lft_joint3"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "lft_joint4"
+																				origin = [ 200.00014, -0.000015258789, 0.0000038146973 ]
+																				angles = [ 0.21952216, 0.000000026255746, 0.00000021349449 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 200.00003, -0.000045776367, 0.0000047683716 ]
+																		angles = [ -0.6706624, 0.000000027309758, 0.00000032001626 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 22.87429, -0.000015258789, -1.9999986 ]
+																angles = [ -2.559173, 0.000000030997633, 0.00000010608256 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -22.756685, 0.0, -0.17918491 ]
+														angles = [ 2.5591724, 0.000000023850488, 0.00000032085762 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ 36.129135, 0.000030517578, 1.8999648 ]
+												angles = [ -2.5591736, 0.00000004578517, -0.000000107797646 ]
+												do_not_discard = false
+											},
+											{
+												_class = "Bone"
+												name = "rotor_b"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "rotor_2"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "center_2"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "joint5"
+																		origin = [ -199.99998, -0.000015258789, 0.0 ]
+																		angles = [ 0.21952255, 0.0000000033350778, 0.000000000006389002 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -200.00012, -0.000045776367, -0.0000047683716 ]
+																angles = [ -0.67066187, -0.0000000012521564, -0.00000021344337 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 0.0, 0.000015258789, 0.00000047683716 ]
+														angles = [ -0.00000025346404, -0.00000000250129, 0.0000001067217 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "right_side_2"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "rgt_joint5"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "rgt_joint6"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "rgt_joint7"
+																				origin = [ -200.00034, 0.000030517578, -0.0000009536743 ]
+																				angles = [ 0.21952255, 0.000000015007851, 0.00000000002875051 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -199.99991, -0.000015258789, 0.0000009536743 ]
+																		angles = [ -0.67066187, 0.000000007086048, -0.00000021349217 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -22.68887, 0.000015258789, -3.999999 ]
+																angles = [ -2.5591724, 0.000000012636531, 0.000000106492685 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 22.756687, -0.000030517578, 0.17918682 ]
+														angles = [ 2.5591724, -0.0000000065591697, -0.000000106921455 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "left_side_2"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "lft_joint5"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "lft_joint6"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "lft_joint7"
+																				origin = [ -200.00037, 0.000030517578, -0.0000038146973 ]
+																				angles = [ 0.21952255, 0.000000015007851, 0.00000000002875051 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -199.99983, -0.000045776367, -0.0000019073486 ]
+																		angles = [ -0.67066187, 0.000000007086048, -0.00000021349217 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -22.874287, 0.000045776367, 1.999999 ]
+																angles = [ -2.5591724, 0.000000012636531, 0.000000106492685 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 22.756687, -0.000030517578, 0.17918682 ]
+														angles = [ 2.5591724, -0.0000000065591697, -0.000000106921455 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ -36.12918, -0.000030517578, -1.89997 ]
+												angles = [ -3.4614506, 0.000000014383888, -179.99998 ]
+												do_not_discard = false
+											},
+											{
+												_class = "Bone"
+												name = "rotor_c"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "rotor_3"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "center_3"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "joint6"
+																		origin = [ 199.99994, -0.000030517578, -0.000021457672 ]
+																		angles = [ 0.21952623, -0.00000021344498, -0.000000000408903 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 200.00008, 0.0, -0.000022888184 ]
+																angles = [ -0.67065793, -0.00000000031232442, 0.00000005336451 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -0.0000076293945, 0.0, -0.0000014305115 ]
+														angles = [ 0.0000008537736, -0.00000000000000079513863, -0.0000001067217 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "right_side_3"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "rgt_joint8"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "rgt_joint9"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "rgt_joint10"
+																				origin = [ 200.0, 0.000030517578, -0.000002861023 ]
+																				angles = [ 0.21952538, 0.00000000010222535, 0.000000053361244 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 200.00003, -0.000015258789, -0.000027656555 ]
+																		angles = [ -0.6706588, -0.0000000009369745, 0.00000016009353 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 22.688927, 0.0, 3.9999986 ]
+																angles = [ -2.5591757, 0.00000011040753, -0.00000016262855 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -22.756693, 0.0, -0.17918587 ]
+														angles = [ 2.559175, -0.00000021365649, -0.000000004772388 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "left_side_3"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "lft_joint8"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "lft_joint9"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "lft_joint10"
+																				origin = [ 200.0, -0.000015258789, -0.000030517578 ]
+																				angles = [ 0.21952538, 0.00000000010222535, 0.000000053361244 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 200.0, 0.0, -0.000013828278 ]
+																		angles = [ -0.6706588, -0.0000000009369745, 0.00000016009353 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 22.87429, 0.0, -2.0000033 ]
+																angles = [ -2.5591757, 0.00000011040753, -0.00000016262855 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -22.756693, 0.0, -0.17918587 ]
+														angles = [ 2.559175, -0.00000021365649, -0.000000004772388 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ 19.70999, 0.0, -30.338768 ]
+												angles = [ 57.440823, -0.00000035755906, 0.0000000122232455 ]
+												do_not_discard = false
+											},
+											{
+												_class = "Bone"
+												name = "rotor_d"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "rotor_4"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "center_4"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "joint7"
+																		origin = [ -200.00006, 0.000015258789, -0.0000538826 ]
+																		angles = [ 0.2195194, 0.00000010651804, -0.00000010651804 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -200.0001, 0.000030517578, -0.00002861023 ]
+																angles = [ -0.67066646, 0.00000000031232839, -0.00000005336451 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 0.0000019073486, 0.000015258789, -0.0000019073486 ]
+														angles = [ 0.00000000000000009939233, -0.0000002134434, 0.00000005336085 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "right_side_4"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "rgt_joint11"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "rgt_joint12"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "rgt_joint13"
+																				origin = [ -200.00043, 0.000015258789, -0.000037670135 ]
+																				angles = [ 0.2195194, -0.00000031965635, 0.0000002661929 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -199.99983, 0.000015258789, -0.000045776367 ]
+																		angles = [ -0.67066556, -0.000000107666, 0.00000016071816 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -22.68888, -0.000030517578, -4.000002 ]
+																angles = [ -2.559176, -0.0000000035792922, 0.00000016024238 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 22.756693, 0.000030517578, 0.17918634 ]
+														angles = [ 2.5591724, -0.00000021604268, -0.000000111600635 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "left_side_4"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "lft_joint11"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "lft_joint12"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "lft_joint13"
+																				origin = [ -200.00046, 0.000015258789, -0.00004196167 ]
+																				angles = [ 0.2195194, -0.00000031965635, 0.0000002661929 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -199.99973, 0.0, -0.00004863739 ]
+																		angles = [ -0.67066556, -0.000000107666, 0.00000016071816 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -22.874298, 0.0, 1.9999924 ]
+																angles = [ -2.559176, -0.0000000035792922, 0.00000016024238 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 22.756693, 0.000030517578, 0.17918634 ]
+														angles = [ 2.5591724, -0.00000021604268, -0.000000111600635 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ -19.710012, 0.000015258789, 30.338802 ]
+												angles = [ 56.53855, -0.000000073141436, -179.99998 ]
+												do_not_discard = false
+											},
+											{
+												_class = "Bone"
+												name = "rotor_e"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "rotor_5"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "center_5"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "joint8"
+																		origin = [ 200.00014, -0.000015258789, 0.000006198883 ]
+																		angles = [ 0.21951512, -0.000000106518044, 0.000000106518044 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 200.0, -0.000015258789, 0.000008106232 ]
+																angles = [ -0.670663, -0.0000000006246536, 0.00000010672902 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 0.0, -0.000015258789, 0.00000047683716 ]
+														angles = [ -0.000005976415, -0.0000003201651, 0.000000053360868 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "right_side_5"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "rgt_joint14"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "rgt_joint15"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "rgt_joint16"
+																				origin = [ 200.00003, -0.000045776367, 0.00005054474 ]
+																				angles = [ 0.21951428, -0.0000005336125, -0.0000000010222018 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 200.00006, -0.000015258789, 0.000044822693 ]
+																		angles = [ -0.6706656, -0.00000074772777, 0.000000111101606 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 22.68892, 0.000015258789, 4.000004 ]
+																angles = [ -2.5591803, -0.00000010324895, -0.00000015785619 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -22.756678, 0.000015258789, -0.17919111 ]
+														angles = [ 2.559168, -0.0000006361971, 0.00000019933937 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "left_side_5"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "lft_joint14"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "lft_joint15"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "lft_joint16"
+																				origin = [ 200.00006, -0.000030517578, 0.000076293945 ]
+																				angles = [ 0.21951428, -0.0000005336125, -0.0000000010222018 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 200.00009, -0.000015258789, 0.000041484833 ]
+																		angles = [ -0.6706656, -0.00000074772777, 0.000000111101606 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 22.874283, -0.000030517578, -1.9999962 ]
+																angles = [ -2.5591803, -0.00000010324895, -0.00000015785619 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -22.756678, 0.000015258789, -0.17919111 ]
+														angles = [ 2.559168, -0.0000006361971, 0.00000019933937 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ -16.419144, -0.000045776367, -32.238724 ]
+												angles = [ 62.559166, 179.99998, 179.99998 ]
+												do_not_discard = false
+											},
+											{
+												_class = "Bone"
+												name = "rotor_f"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "rotor_6"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "center_6"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "joint9"
+																		origin = [ -200.0, -0.000015258789, 0.000011920929 ]
+																		angles = [ 0.2195245, 0.00000010662026, -0.000000053156793 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -200.00008, -0.000015258789, 0.000017642975 ]
+																angles = [ -0.6706562, -0.00000010547972, -0.00000021283337 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -0.0000038146973, -0.000015258789, 0.0000019073486 ]
+														angles = [ 0.0000051226416, 0.00000021344339, -0.00000026680425 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "right_side_6"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "rgt_joint17"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "rgt_joint18"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "rgt_joint19"
+																				origin = [ -200.00047, 0.0, 0.00003194809 ]
+																				angles = [ 0.21952195, 0.00000021344498, 0.00000000040889506 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -199.99985, 0.000030517578, 0.000009536743 ]
+																		angles = [ -0.67065966, 0.00000021501965, -0.00000026807186 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -22.688877, -0.000015258789, -3.9999971 ]
+																angles = [ -2.5591662, 0.00000032048473, -0.000000007158558 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 22.75669, 0.000015258789, 0.17918444 ]
+														angles = [ 2.559181, 0.00000031451927, -0.000000259912 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "left_side_6"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "lft_joint17"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "lft_joint18"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "lft_joint19"
+																				origin = [ -200.00046, 0.0, 0.00001859665 ]
+																				angles = [ 0.21952195, 0.00000021344498, 0.00000000040889506 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -199.99976, -0.000045776367, 0.0000052452087 ]
+																		angles = [ -0.67065966, 0.00000021501965, -0.00000026807186 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -22.874287, 0.000015258789, 2.0000029 ]
+																angles = [ -2.5591662, 0.00000032048473, -0.000000007158558 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 22.75669, 0.000015258789, 0.17918444 ]
+														angles = [ 2.559181, 0.00000031451927, -0.000000259912 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ 16.419167, 0.0, 32.238766 ]
+												angles = [ 63.46144, 179.99998, -0.00000062134563 ]
+												do_not_discard = false
+											},
+										]
+										origin = [ 0.07490671, -10.422516, 0.53466177 ]
+										angles = [ 3.787061, -0.027195245, 0.09119957 ]
+										do_not_discard = false
+									},
+								]
+								origin = [ -0.000000000000063948846, 28.131805, 1.2431669 ]
+								angles = [ -0.00000000000000028096048, 0.000000000000012722218, 2.530256 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "back_ramp"
+								origin = [ 0.21259062, -150.35135, -197.9332 ]
+								angles = [ 0.0, 0.0, -45.000004 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "engsmokea"
+								origin = [ 61.56893, -40.854538, 152.6757 ]
+								angles = [ -0.0, 0.0, 0.0 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "engsmokeb"
+								origin = [ -61.56893, -40.854538, 152.6757 ]
+								angles = [ -0.0, 0.0, 0.0 ]
+								do_not_discard = false
+							},
+						]
+						origin = [ 0.00000000000002842171, -0.000007977503, 182.504 ]
+						angles = [ -0.0, 90.0, 90.0 ]
+						do_not_discard = false
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children = 
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = "main_root"
+						tag = ""
+						mass_override = 50.000004
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						linear_drag = 1.0
+						angular_drag = 1.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_0_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_0_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_1_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_1_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_2_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_2_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_3_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_3_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_4_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_4_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_5_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_5_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_6_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_6_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_7_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_7_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_8_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_8_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_9_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_9_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_10_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_10_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_11_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_11_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_12_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_12_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_13_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_13_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_14_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_14_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_15_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_15_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_16_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_16_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_17_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_17_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_18_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_18_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_19_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_19_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_20_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_20_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_21_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_21_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_22_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_22_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_23_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_23_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_24_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_24_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_25_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_25_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_26_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_26_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_27_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_27_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_28_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_28_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_29_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_29_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_30_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_30_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_31_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_31_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_32_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_32_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_33_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_33_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_34_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_34_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_35_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_35_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_36_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_36_mesh",
+							]
+						}
+					},
+					{
+						_class = "PhysicsHullFile"
+						name = "main_root_37_mesh"
+						parent_bone = "main_root"
+						surface_prop = "metalvehicle"
+						collision_prop = "default"
+						tool_material = ""
+						recenter_on_parent_bone = true
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/phys/helicopter_rescue_phy.dmx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						small_element_threshold = 0.0
+						thin_element_threshold = 0.0
+						optimization_algorithm = "QEM"
+						disable_region_svm = false
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"main_root_37_mesh",
+							]
+						}
+					},
+				]
+				leave_body_collision_unmodified = false
+				body_order = "bone_depth"
+			},
+			{
+				_class = "AttachmentList"
+				children = 
+				[
+					{
+						_class = "Attachment"
+						name = "starboard_light"
+						parent_bone = "main_root"
+						relative_origin = [ -135.39088, -99.452324, -6.103248 ]
+						relative_angles = [ -0.0, 90.0, 0.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+					{
+						_class = "Attachment"
+						name = "port_light"
+						parent_bone = "main_root"
+						relative_origin = [ 135.92325, -99.326904, -6.5503 ]
+						relative_angles = [ -0.0, -90.0, 0.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+					{
+						_class = "Attachment"
+						name = "strobe_red"
+						parent_bone = "main_root"
+						relative_origin = [ 33.9995, 77.19324, -564.2175 ]
+						relative_angles = [ -0.0, 0.0, 0.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+					{
+						_class = "Attachment"
+						name = "port_backlight"
+						parent_bone = "main_root"
+						relative_origin = [ 41.599247, -60.66204, -378.13184 ]
+						relative_angles = [ -0.0, -90.0, -90.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+					{
+						_class = "Attachment"
+						name = "starboard_backlight"
+						parent_bone = "main_root"
+						relative_origin = [ -40.533962, -61.213257, -381.14322 ]
+						relative_angles = [ -0.0, -90.0, -90.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+					{
+						_class = "Attachment"
+						name = "engSmokeA"
+						parent_bone = "engsmokea"
+						relative_origin = [ 0.0, 0.0, 0.0 ]
+						relative_angles = [ -0.0, 0.0, 0.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+					{
+						_class = "Attachment"
+						name = "engSmokeB"
+						parent_bone = "engsmokeb"
+						relative_origin = [ 0.0, 0.0, 0.0 ]
+						relative_angles = [ -0.0, 0.0, 0.0 ]
+						weight = 1.0
+						ignore_rotation = false
+					},
+				]
+			},
+			{
+				_class = "HitboxSetList"
+				children = 
+				[
+					{
+						_class = "HitboxSet"
+						name = "default"
+						children = 
+						[
+							{
+								_class = "Hitbox"
+								parent_bone = "main_root"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -141.44412, -181.40762, -597.0125 ]
+								hitbox_maxs = [ 141.8693, 75.60181, 373.84708 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "piston_top"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -99.63716, -1.465859 ]
+								hitbox_maxs = [ 38.32619, 1.4661397, 1.466394 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "piston_bot"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -4.6550264, -96.21133, -0.99909157 ]
+								hitbox_maxs = [ 44.92254, 0.99883586, 0.9985484 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "back_rotor"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -11.326071, -116.09599, -116.09558 ]
+								hitbox_maxs = [ 0.00017132012, 116.0951, 116.09552 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_a"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -32.89625, -17.917366, -21.866688 ]
+								hitbox_maxs = [ 16.2725, 11.497726, 21.313263 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_1"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -30.6839, -17.904358, -18.68268 ]
+								hitbox_maxs = [ 211.05573, 11.497241, 15.039455 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "center_1"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -1.0603725, -1.6639973, -16.930765 ]
+								hitbox_maxs = [ 204.7392, 2.5141933, 9.2853565 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "joint4"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -108.27357, 0.0, -12.894365 ]
+								hitbox_maxs = [ 0.0, 3.4346101, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint2"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.000015258789, -3.6882145 ]
+								hitbox_maxs = [ 200.00003, 5.5081673, 0.89275116 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint3"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -1.0238117, 0.0, -4.5116706 ]
+								hitbox_maxs = [ 200.00003, 2.6411, 0.00000333786 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint4"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -148.23659, 0.0, -11.16196 ]
+								hitbox_maxs = [ 0.0, 3.4063451, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint2"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.000015258789, -3.2265565 ]
+								hitbox_maxs = [ 200.00003, 5.254361, 1.3544114 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint3"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -1.1023245, -0.000015258789, -6.29457 ]
+								hitbox_maxs = [ 200.00002, 3.16025, 0.0000019073486 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint4"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -40.335346, 0.0, -9.695872 ]
+								hitbox_maxs = [ 0.0, 3.394692, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_b"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -7.636325, -11.494055, -21.073147 ]
+								hitbox_maxs = [ 33.16866, 17.913437, 15.790265 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_2"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -210.90973, -11.490895, -19.549294 ]
+								hitbox_maxs = [ 30.83008, 17.913437, 8.418596 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "center_2"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -204.97939, -2.3281202, -18.92171 ]
+								hitbox_maxs = [ 0.0, 2.058538, 8.632973 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "joint5"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -3.8303518, -2.3528748, -13.385124 ]
+								hitbox_maxs = [ 70.593094, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint5"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -200.25638, -5.1733966, -0.76761305 ]
+								hitbox_maxs = [ 0.0, 0.000015258789, 4.1551886 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint6"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -200.00044, -2.3727918, -2.8601027 ]
+								hitbox_maxs = [ 46.10821, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint7"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -2.235613, -10.582165 ]
+								hitbox_maxs = [ 80.65098, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint5"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -199.9998, -5.1287613, -1.8568319 ]
+								hitbox_maxs = [ 0.0, 0.0, 1.1155347 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint6"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -201.65239, -2.3529112, -9.282329 ]
+								hitbox_maxs = [ 46.043, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint7"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -1.6164409, -2.3529105, -9.288567 ]
+								hitbox_maxs = [ 80.58746, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_c"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -35.83386, -17.921942, -21.567678 ]
+								hitbox_maxs = [ 8.061686, 11.495284, 21.612232 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_3"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -35.83386, -17.917362, -18.469072 ]
+								hitbox_maxs = [ 211.55324, 11.492351, 15.336493 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "center_3"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -2.2662985, -16.722868 ]
+								hitbox_maxs = [ 205.23903, 2.3358805, 9.493094 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "joint6"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -70.51951, 0.0, -8.29101 ]
+								hitbox_maxs = [ 0.75474244, 2.2733839, 0.39397377 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint8"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, 0.0, -0.0000067949295 ]
+								hitbox_maxs = [ 200.0, 5.1347084, 1.6871785 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint9"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, 0.0, -0.63222325 ]
+								hitbox_maxs = [ 200.00002, 2.3235016, 1.5459771 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint10"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -80.65217, 0.0, -8.315413 ]
+								hitbox_maxs = [ 0.0, 2.2610147, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint8"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, 0.0, -0.0000023841858 ]
+								hitbox_maxs = [ 199.99997, 5.1594253, 2.1391523 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint9"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, 0.0, -0.18204218 ]
+								hitbox_maxs = [ 200.00002, 2.348233, 1.9961467 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint10"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -80.493416, 0.0, -6.3875923 ]
+								hitbox_maxs = [ 0.0, 2.2857268, 0.9382054 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_d"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -15.823571, -11.497352, -21.369625 ]
+								hitbox_maxs = [ 32.46903, 17.90036, 17.09203 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_4"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -210.40894, -11.495428, -19.754717 ]
+								hitbox_maxs = [ 31.074781, 17.90036, 8.124306 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "center_4"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -204.48087, -2.956497, -19.132877 ]
+								hitbox_maxs = [ 0.0, 1.5450615, 8.422349 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "joint7"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -2.5037773, -2.893089, -9.430905 ]
+								hitbox_maxs = [ 9.17543, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint11"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -199.99986, -5.5401235, -0.60560524 ]
+								hitbox_maxs = [ 0.0, 0.0, 6.7678766 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint12"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -200.00044, -2.38908, -1.1780365 ]
+								hitbox_maxs = [ 0.0, 0.0, 0.00000071525574 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint13"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -2.7768197, -6.6279407 ]
+								hitbox_maxs = [ 105.85353, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint11"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -199.99979, -5.54014, -1.0687054 ]
+								hitbox_maxs = [ 0.0, 0.000015258789, 1.1661814 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint12"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -200.00047, -2.7445104, -1.6406733 ]
+								hitbox_maxs = [ 0.0, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint13"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -3.0463195, -6.5227942 ]
+								hitbox_maxs = [ 103.62497, 0.0, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_e"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -36.00271, -17.921923, -21.286299 ]
+								hitbox_maxs = [ 8.121849, 11.487949, 16.66926 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_5"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -30.440905, -17.921923, -17.931492 ]
+								hitbox_maxs = [ 211.61705, 11.486004, 8.451793 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "center_5"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -2.514384, -16.18618 ]
+								hitbox_maxs = [ 205.30887, 1.7752999, 10.027937 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "right_side_5"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, 0.0, 0.0 ]
+								hitbox_maxs = [ 37.282677, 4.9267716, 6.0387883 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint14"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.000015258789, -1.4181641 ]
+								hitbox_maxs = [ 200.22388, 5.0728717, 1.9742851 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint15"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.43794107, -5.2968025 ]
+								hitbox_maxs = [ 202.98323, 1.6291914, 1.7392529 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint14"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.000015258789, 0.0 ]
+								hitbox_maxs = [ 200.37827, 5.2190065, 4.6160927 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint15"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.2187614, -6.7506037 ]
+								hitbox_maxs = [ 202.97906, 1.921413, 2.19708 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_f"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -15.715503, -11.497723, -15.338914 ]
+								hitbox_maxs = [ 32.543118, 17.900366, 21.529774 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rotor_6"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -210.3367, -11.497723, -20.29145 ]
+								hitbox_maxs = [ 31.148912, 17.8958, 15.196591 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "center_6"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -204.41444, -2.555756, -19.67053 ]
+								hitbox_maxs = [ 0.0, 1.3986726, 7.8862696 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "joint9"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -1.6756942, -12.090268 ]
+								hitbox_maxs = [ 10.546114, 1.0535315, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint17"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -199.99988, -4.356854, -2.2683184 ]
+								hitbox_maxs = [ 0.0, 0.61369634, 0.90810513 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint18"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -200.00046, -1.6527345, -1.961129 ]
+								hitbox_maxs = [ 0.0, 1.1031622, 1.8574059 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "rgt_joint19"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -0.76578987, -9.287366 ]
+								hitbox_maxs = [ 40.21295, 1.1791073, 0.0 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint17"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -199.99977, -4.9553056, -2.7521913 ]
+								hitbox_maxs = [ 0.0, 0.015229448, 0.42423147 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint18"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -200.00046, -2.854966, -2.4441774 ]
+								hitbox_maxs = [ 0.0, 0.50478196, 0.56659174 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "lft_joint19"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ 0.0, -2.591271, -8.896505 ]
+								hitbox_maxs = [ 100.517006, 1.1845298, 0.38001525 ]
+							},
+							{
+								_class = "Hitbox"
+								parent_bone = "back_ramp"
+								surface_property = "metalvehicle"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -55.062172, 0.0, -78.086815 ]
+								hitbox_maxs = [ 55.062157, 35.96928, 0.0 ]
+							},
+						]
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "helicopter_rescue_bg_body_lod0"
+						filename = "models/l4d2/props_vehicles/helicopter_rescue_refs/mesh/helicopter_rescue_bg_body_lod0.dmx"
+						import_scale = 1.0
+						import_filter = 
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		document_sub_type = "ModelDocSubType_None"
+	}
+}

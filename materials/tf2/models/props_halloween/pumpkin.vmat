@@ -1,0 +1,46 @@
+"Layer0"
+{
+	"Shader"		"csgo_vertexlitgeneric.vfx"
+	"TextureColor"		"materials/tf2/models/props_halloween/pumpkin_color.tga"
+	"TextureNormal"		"[0.505882 0.501961 1.000000 1.000000]"
+	"TextureAmbientOcclusion"		"materials/default/default_ao.tga"
+	"TextureMetalness"		"[0.000000 0.000000 0.000000]"
+	"TextureRoughness"		"materials/tf2/models/props_halloween/pumpkin_rough.tga"
+	"F_SPECULAR_DIRECT"		"1"
+	"F_SPECULAR_INDIRECT"		"1"
+	"legacy_import"
+	{
+		"VertexlitGeneric"
+		{
+			"<dx90"
+			{
+				"$fallbackmaterial"		"models\props_halloween/pumpkin_dx80"
+			}
+			"$baseTexture"		"models\props_halloween/pumpkin"
+			"$bumpmap"		"models\effects\flat_normal"
+			"$detail"		"models\props_halloween/pumpkin_detail"
+			"$detailscale"		"1"
+			"$detailblendfactor"		"1"
+			"$detailblendmode"		"5"
+			"$phong"		"1"
+			"$phongexponent"		"3"
+			"$phongboost"		"0.250000"
+			"$lightwarptexture"		"models\player\pyro\pyro_lightwarp"
+			"$phongfresnelranges"		"[2 0 2]"
+			"$basemapalphaphongmask"		"1"
+			"$rimlight"		"1"
+			"$rimlightexponent"		"2"
+			"$rimlightboost"		"1"
+			"Proxies"
+			{
+				"Sine"
+				{
+					"sinemax"		"1"
+					"sinemin"		"0.250000"
+					"sineperiod"		"0.500000"
+					"resultvar"		"$detailblendfactor"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,36 @@
+<!-- dmx encoding keyvalues2_noids 1 format vtex 1 -->
+"CDmeVtex"
+{
+    "m_inputTextureArray" "element_array"
+    [
+        "CDmeInputTexture"
+        {
+            "m_name" "string" "Sky"
+            "m_fileName" "string" "materials/halloween_storm_cube_import.png"
+            "m_colorSpace" "string" "srgb"
+            "m_typeString" "string" "Cube"
+            "m_imageProcessorArray" "element_array" []
+        }
+    ]
+    "m_outputTypeString" "string" "Cube"
+    "m_outputFormat" "string" "BC6H"
+    "m_outputClearColor" "vector4" "0 0 0 0"
+    "m_nOutputMinDimension" "int" "0"
+    "m_nOutputMaxDimension" "int" "0"
+    "m_textureOutputChannelArray" "element_array"
+    [
+        "CDmeTextureOutputChannel"
+        {
+            "m_inputTextureArray" "string_array" [ "Sky" ]
+            "m_srcChannels" "string" "rgb"
+            "m_dstChannels" "string" "rgb"
+            "m_mipAlgorithm" "CDmeImageProcessor"
+            {
+                "m_algorithm" "string" "Box"
+                "m_stringArg" "string" ""
+                "m_vFloat4Arg" "vector4" "0 0 0 0"
+            }
+            "m_outputColorSpace" "string" "linear"
+        }
+    ]
+}

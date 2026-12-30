@@ -1,0 +1,7 @@
+Layer0
+{
+    shader "sky.vfx"
+    g_flBrightnessExposureBias "0.0"
+    g_flRenderOnlyExposureBias "0.0"
+    SkyTexture "materials/halloween_storm_cube.vtex"
+}

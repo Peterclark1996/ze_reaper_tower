@@ -1,0 +1,9 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "sky_occluder.vfx"
+
+	//---- Color ----
+	TextureColor "[0.000000 1.000000 1.000000 1.000000]"
+}

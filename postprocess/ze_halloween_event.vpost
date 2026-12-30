@@ -1,0 +1,93 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	_class = "CPostProcessData"
+	m_layers = 
+	[
+		{
+			_class = "CBrightnessContrastColorCorrectionLayer"
+			m_name = "Brightness/Contrast 1"
+			m_nOpacityPercent = 100
+			m_bVisible = true
+			m_pLayerMask = null
+			m_nBrightness = 0
+			m_nContrast = 15
+		},
+		{
+			_class = "CLocalContrastLayer"
+			m_name = "Local Contrast 1"
+			m_nOpacityPercent = 100
+			m_bVisible = true
+			m_pLayerMask = null
+			m_params = 
+			{
+				m_flLocalContrastStrength = 0.3348
+				m_flLocalContrastEdgeStrength = 0.0632
+				m_flLocalContrastVignetteStart = 0.4436
+				m_flLocalContrastVignetteEnd = 2.0
+				m_flLocalContrastVignetteBlur = 0.629
+			}
+		},
+		{
+			_class = "CToneMappingLayer"
+			m_name = "Tone Mapping"
+			m_nOpacityPercent = 100
+			m_bVisible = true
+			m_pLayerMask = null
+			m_params = 
+			{
+				m_flExposureBias = -0.0976
+				m_flShoulderStrength = 0.1524
+				m_flLinearStrength = 0.4023
+				m_flLinearAngle = 0.0976
+				m_flToeStrength = 0.2
+				m_flToeNum = 0.0
+				m_flToeDenom = 0.6037
+				m_flWhitePoint = 4.0
+				m_flLuminanceSource = 0.0
+				m_flExposureBiasShadows = 0.0
+				m_flExposureBiasHighlights = 0.0
+				m_flMinShadowLum = 0.0
+				m_flMaxShadowLum = 0.5
+				m_flMinHighlightLum = 2.0
+				m_flMaxHighlightLum = 8.0
+			}
+		},
+		{
+			_class = "CBloomLayer"
+			m_name = "Bloom"
+			m_nOpacityPercent = 100
+			m_bVisible = true
+			m_pLayerMask = null
+			m_params = 
+			{
+				m_blendMode = "BLOOM_BLEND_ADD"
+				m_flBloomStrength = 0.163
+				m_flScreenBloomStrength = 0.0
+				m_flBlurBloomStrength = 0.0
+				m_flBloomThreshold = 1.143
+				m_flBloomThresholdWidth = 1.02
+				m_flSkyboxBloomStrength = 1.0
+				m_flBloomStartValue = 1.0
+				m_flComputeBloomStrength = 0.2632
+				m_flComputeBloomThreshold = 8.0
+				m_flComputeBloomRadius = 0.6
+				m_flComputeBloomEffectsScale = 1.0
+				m_flComputeBloomLensDirtStrength = 0.0
+				m_flComputeBloomLensDirtBlackLevel = 0.1
+				m_flBlurWeight = 
+				[
+					0.2, 0.2, 0.2, 0.2,
+					0.2,
+				]
+				m_vBlurTint = 
+				[
+					[ 1.0, 1.0, 1.0 ],
+					[ 1.0, 1.0, 1.0 ],
+					[ 1.0, 1.0, 1.0 ],
+					[ 1.0, 1.0, 1.0 ],
+					[ 1.0, 1.0, 1.0 ],
+				]
+			}
+		},
+	]
+}

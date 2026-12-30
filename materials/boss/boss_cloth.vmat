@@ -1,0 +1,17 @@
+Layer0
+{
+	shader "csgo_complex.vfx"
+
+	F_RENDER_BACKFACES 1
+
+	TextureColor "materials/boss/boss_cloth_color.png"
+	TextureNormal "materials/boss/boss_cloth_normal.png"
+	TextureRoughness "materials/boss/boss_cloth_rough.png"
+	g_flMetalness "0.000"
+	TextureAmbientOcclusion "materials/default/default_ao.tga"
+	g_flModelTintAmount "1.000"
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	g_bFogEnabled "1"
+	g_nTextureAddressModeU "0"
+	g_nTextureAddressModeV "0"
+}

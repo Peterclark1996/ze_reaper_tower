@@ -1,0 +1,221 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	editor_info = 
+	{
+		name = "Hammer 5 Tools"
+		version = "4.9.6"
+	}
+	music = 
+	{
+		type = "csgo_music"
+		volume_convar = "snd_musicvolume"
+		use_mode_music_volume = false
+	}
+	"amb.base" = 
+	{
+		distance_effect_mix = 0.0
+		distance_volume_mapping_curve = 
+		[
+			[0.0, 1.5, 0.0, 0.0, 2.0, 3.0],
+			[2000.0, 0.0, 0.0, 0.0, 2.0, 3.0]
+		]
+		mixgroup = "Amb_Common"
+		position = 
+		[
+			0.0,
+			0.0,
+			0.0
+		]
+		type = "csgo_mega"
+		use_world_position = true
+	}
+	"amb.small" = 
+	{
+		distance_effect_mix = 0.0
+		distance_volume_mapping_curve = 
+		[
+			[0.0, 1.5, 0.0, 0.0, 2.0, 3.0],
+			[1000.0, 0.0, 0.0, 0.0, 2.0, 3.0]
+		]
+		mixgroup = "Amb_Common"
+		position = 
+		[
+			0.0,
+			0.0,
+			0.0
+		]
+		type = "csgo_mega"
+		use_world_position = true
+	}
+	"amb.large" = 
+	{
+		distance_effect_mix = 0.0
+		distance_volume_mapping_curve = 
+		[
+			[0.0, 2.0, 0.0, 0.0, 2.0, 3.0],
+			[4000.0, 0.0, 0.0, 0.0, 2.0, 3.0]
+		]
+		mixgroup = "Amb_Common"
+		position = 
+		[
+			0.0,
+			0.0,
+			0.0
+		]
+		type = "csgo_mega"
+		use_world_position = true
+	}
+	"music.burning_crusade_intro" = 
+	{
+		base = "music"
+		volume = 1.5
+		vsnd_files = 
+		[
+			"sounds/music/burning_crusade_intro.vsnd"
+		]
+	}
+	"music.burning_crusade" = 
+	{
+		base = "music"
+		volume = 1.5
+		vsnd_files = 
+		[
+			"sounds/music/burning_crusade.vsnd"
+		]
+	}
+	"music.elden_ring_character_creation" = 
+	{
+		base = "music"
+		volume = 1.5
+		vsnd_files = 
+		[
+			"sounds/music/elden_ring_character_creation.vsnd"
+		]
+	}
+	"music.through_the_portal" = 
+	{
+		base = "music"
+		volume = 0.8
+		vsnd_files = 
+		[
+			"sounds/music/through_the_portal.vsnd"
+		]
+	}
+	"music.boss_phase1" = 
+	{
+		base = "music"
+		volume = 2.0
+		vsnd_files = 
+		[
+			"sounds/music/boss_phase1.vsnd"
+		]
+	}
+	"music.boss_phase2" = 
+	{
+		base = "music"
+		volume = 2.0
+		vsnd_files = 
+		[
+			"sounds/music/boss_phase2.vsnd"
+		]
+	}
+	slam_hard = 
+	{
+		base = "amb.large"
+		volume = 5.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/slam_hard.vsnd"
+		]
+	}
+	slam_soft = 
+	{
+		base = "amb.large"
+		volume = 4.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/slam_soft.vsnd"
+		]
+	}
+	roar = 
+	{
+		base = "amb.large"
+		volume = 4.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/roar.vsnd"
+		]
+	}
+	death = 
+	{
+		base = "amb.large"
+		volume = 6.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/death.vsnd"
+		]
+	}
+	swipe = 
+	{
+		base = "amb.large"
+		volume = 5.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/swipe.vsnd"
+		]
+	}
+	skull_place = 
+	{
+		base = "amb.small"
+		volume = 4.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/skull_place.vsnd"
+		]
+	}
+	portal_crack = 
+	{
+		base = "amb.large"
+		volume = 6.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/portal_crack.vsnd"
+		]
+	}
+	ritual = 
+	{
+		base = "amb.large"
+		volume = 1.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/ritual.vsnd"
+		]
+	}
+	lightning = 
+	{
+		base = "amb.large"
+		volume = 1
+		vsnd_files_track_01 = 
+		[
+			"sounds/lightning.vsnd"
+		]
+	}
+	scary = 
+	{
+		base = "amb.large"
+		volume = 2.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/scary.vsnd"
+		]
+	}
+	trumpet = 
+	{
+		base = "amb.large"
+		volume = 2.0
+		vsnd_files_track_01 = 
+		[
+			"sounds/trumpet.vsnd"
+		]
+	}
+}

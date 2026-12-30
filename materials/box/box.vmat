@@ -1,0 +1,41 @@
+// Stone rune box. Generated from the reference image by source/box/ (gen.py + maps.py).
+// 1024x1024 atlas: side elevation (shared by all 4 sides), pillar side walls, top quadrant, ledge strips.
+
+Layer0
+{
+	shader "csgo_complex.vfx"
+
+	//---- Self Illum ----
+	F_SELF_ILLUM 1
+
+	//---- Color ----
+	TextureColor "materials/box/box_color.png"
+	g_flModelTintAmount "1.000"
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+
+	//---- Normal / Lighting ----
+	TextureNormal "materials/box/box_normal.png"
+	TextureRoughness "materials/box/box_rough.png"
+	TextureAmbientOcclusion "materials/box/box_ao.png"
+	g_flMetalness "0.000"
+
+	//---- Self Illum (orange runes and seams) ----
+	TextureSelfIllumMask "materials/box/box_selfillum.png"
+	g_flSelfIllumAlbedoFactor "1.000"
+	g_flSelfIllumBrightness "4.000"
+	g_flSelfIllumScale "1.000"
+	g_vSelfIllumScrollSpeed "[0.000 0.000]"
+	g_vSelfIllumTint "[1.000000 1.000000 1.000000 0.000000]"
+
+	//---- Fog ----
+	g_bFogEnabled "1"
+
+	//---- Texture Address Mode ----
+	g_nTextureAddressModeU "0" // Wrap
+	g_nTextureAddressModeV "0" // Wrap
+
+	SystemAttributes
+	{
+		PhysicsSurfaceProperties "concrete"
+	}
+}

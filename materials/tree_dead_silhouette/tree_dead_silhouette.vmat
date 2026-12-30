@@ -1,0 +1,29 @@
+// Textured cut-out card of models/tree_dead.vmdl, rendered orthographically at 150 degrees yaw.
+// 1024 px = 256 units: Fit it to a 256 x 256 face to match the model's real size (trunk base on the bottom edge, origin at the horizontal centre).
+
+Layer0
+{
+	shader "csgo_complex.vfx"
+
+	F_ALPHA_TEST 1
+	F_RENDER_BACKFACES 1
+
+	TextureColor "materials/tree_dead_silhouette/tree_dead_silhouette_color.png"
+	TextureTranslucency "materials/tree_dead_silhouette/tree_dead_silhouette_trans.png"
+	TextureNormal "materials/tree_dead_silhouette/tree_dead_silhouette_normal.png"
+	TextureRoughness "[0.784314 0.784314 0.784314 0.000000]"
+	TextureAmbientOcclusion "materials/default/default_ao.tga"
+	g_flAlphaTestReference "0.500"
+	g_flAntiAliasedEdgeStrength "1.000"
+	g_flMetalness "0.000"
+	g_flModelTintAmount "1.000"
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	g_bFogEnabled "1"
+	g_nTextureAddressModeU "0"
+	g_nTextureAddressModeV "0"
+
+	SystemAttributes
+	{
+		PhysicsSurfaceProperties "Wood_Tree"
+	}
+}
